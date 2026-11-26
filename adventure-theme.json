@@ -68,11 +68,12 @@
     "PRIMARY_700": "#0A0F08",
     "BRAND_500": "#189AD3",
     "BRAND_560": "#F7C926"
-  },
-  "background": {
+      "background": {
     "url": "https://githubusercontent.com",
     "blur": 0,
     "alpha": 0.45
+  },
+
   },
   "spec": 2
 }
