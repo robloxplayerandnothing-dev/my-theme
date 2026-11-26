@@ -1,0 +1,78 @@
+{
+  "name": "Adventure Time - Chilling in Ooo",
+  "description": "Custom Finn & Jake grass background theme for Kettu",
+  "authors": [
+    {
+      "name": "robloxplayerandnothing-dev",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#FFFFFF"
+    ],
+    "HEADER_SECONDARY": [
+      "#F7C926"
+    ],
+    "TEXT_NORMAL": [
+      "#F4F6F7"
+    ],
+    "TEXT_MUTED": [
+      "#B8E08F"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#88C957"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F7C926"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "rgba(24, 34, 18, 0.72)"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "rgba(18, 26, 14, 0.82)"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "rgba(14, 20, 11, 0.88)"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "rgba(10, 15, 8, 0.92)"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#189AD3"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#182212"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "rgba(24, 34, 18, 0.72)"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "rgba(18, 26, 14, 0.82)"
+    ],
+    "CHAT_BACKGROUND": [
+      "rgba(24, 34, 18, 0.65)"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "rgba(18, 26, 14, 0.85)"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_500": "#182212",
+    "PRIMARY_600": "#182212",
+    "PRIMARY_630": "#121A0E",
+    "PRIMARY_660": "#0E140B",
+    "PRIMARY_700": "#0A0F08",
+    "BRAND_500": "#189AD3",
+    "BRAND_560": "#F7C926"
+  },
+  "background": {
+    "url": "https://githubusercontent.com",
+    "blur": 0,
+    "alpha": 0.45
+  },
+  "spec": 2
+}
